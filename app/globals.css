@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/instrument-sans';
+@custom-variant dark (&:where(.dark, .dark *));
+:root { --bg:#F8F9FC; --card:#FFFFFF; --ink:#1F2937; --muted:#6B7280; --line:#E5E7EB; --accent:#64748B; --accent-ink:#FFFFFF; --soft:#A5A6C7; --wash:#F1F2F8; --high:#7A5A1E; --high-bg:#FBF3E2; --low:#9B3D4F; --low-bg:#FBECEF;
+  --p1:#C4683F; --p2:#4A6FA5; --p3:#A34E78; --p4:#A98427; --p5:#8583C6; color-scheme: light; }
+.dark { --bg:#12161F; --card:#1A202C; --ink:#E8EAF0; --muted:#A0A8B8; --line:#2C3444; --accent:#94A3B8; --accent-ink:#12161F; --soft:#A5A6C7; --wash:#232A39; --high:#E7C987; --high-bg:#3A3020; --low:#F0A9B6; --low-bg:#3C232B;
+  --p1:#D47C54; --p2:#6C93CC; --p3:#C06C96; --p4:#B9943A; --p5:#9A98DA; color-scheme: dark; }
+@theme inline { --color-bg:var(--bg); --color-card:var(--card); --color-ink:var(--ink); --color-muted:var(--muted); --color-line:var(--line); --color-accent:var(--accent); --color-accent-ink:var(--accent-ink); --color-soft:var(--soft); --color-wash:var(--wash); --color-high:var(--high); --color-high-bg:var(--high-bg); --color-low:var(--low); --color-low-bg:var(--low-bg); --font-sans:'Instrument Sans Variable', ui-sans-serif, system-ui, sans-serif; }
+body { background:var(--bg); color:var(--ink); font-family:var(--font-sans); font-size:14px; line-height:1.5; -webkit-font-smoothing:antialiased; }
+button:not(:disabled), [role=button] { cursor:pointer; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.num { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; } }
