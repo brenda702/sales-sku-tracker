@@ -297,3 +297,5 @@ do $$ declare f record; begin
   end loop; end $$;
 revoke execute on function private.put_order(int,uuid,text,jsonb), private.block_if_demo() from public;
 grant execute on function private.put_order(int,uuid,text,jsonb), private.block_if_demo() to authenticated, service_role;
+
+revoke all on public.sales_lines, public.v_daily_sales, public.v_monthly_sales, public.v_ytd_sales, public.v_sku_revenue_rank from anon;
